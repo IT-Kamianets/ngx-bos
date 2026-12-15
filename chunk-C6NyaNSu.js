@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-I0lPmLeF.js`).then(o=>o.ProfileComponent)}];export{t as routes};

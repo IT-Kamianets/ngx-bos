@@ -1,0 +1,1 @@
+var o=[{path:``,loadComponent:()=>import(`./chunk-C-I4TU2D.js`).then(t=>t.ActivityComponent)}];export{o as routes};
